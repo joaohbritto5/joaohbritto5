@@ -26,9 +26,8 @@ Aqui estão algumas das linguagens de programação e tecnologias que estou fami
 
 ## 📫 Contato
 
-[![Linkedin](https://img.shields.io/badge/-JoãoHenrique-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/joão-henrique-84a45230b)](www.linkedin.com/in/joão-henrique-84a45230b)
-[![Gmail Badge](https://img.shields.io/badge/-joaohenriquebomfim2005@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:SEU-EMAIL)](mailto:joaohenriquebomfim2005@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/joaohbritto5?label=follow&style=social)]([https://github.com/joaohbritto5])
+[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/joão-henrique-84a45230b/)
+[![My Skills](https://skillicons.dev/icons?i=gmail)](mailto:joaohenriquebomfim2005@gmail.com)
 
 ## ⚙️ GitHub Analytics
 
